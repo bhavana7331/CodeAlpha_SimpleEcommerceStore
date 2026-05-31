@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>CodeAlpha Simple E-Commerce Store</h1>
+<p>Online Shopping Website</p>
+<h1>My E-Commerce Store</h1>
+
+<a href="register.html">Register</a> |
+<a href="login.html">Login</a> |
+<a href="cart.html">View Cart</a>
+
+<div class="products">
+
+    <div class="card">
+        <h2>Laptop</h2>
+        <p>₹50000</p>
+
+        <a href="laptop.html">
+            <button>View Details</button>
+        </a>
+
+        <br><br>
+
+        <button onclick="addToCart('Laptop',50000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Phone</h2>
+        <p>₹20000</p>
+
+        <a href="phone.html">
+            <button>View Details</button>
+        </a>
+
+        <br><br>
+
+        <button onclick="addToCart('Phone',20000)">
+            Add To Cart
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Headphones</h2>
+        <p>₹2000</p>
+
+        <a href="headphones.html">
+            <button>View Details</button>
+        </a>
+
+        <br><br>
+
+        <button onclick="addToCart('Headphones',2000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

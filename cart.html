@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Your Cart</h1>
+
+<div id="cartItems"></div>
+
+<script>
+
+let cart =
+JSON.parse(localStorage.getItem("cart"))
+|| [];
+
+let output="";
+
+let total=0;
+
+cart.forEach(item=>{
+
+output += `
+<p>
+${item.name}
+- ₹${item.price}
+</p>
+`;
+
+total += item.price;
+
+});
+
+output += `
+<h2>Total = ₹${total}</h2>
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+`;
+
+document.getElementById(
+"cartItems"
+).innerHTML=output;
+
+function placeOrder(){
+
+alert(
+"Order Placed Successfully"
+);
+
+localStorage.removeItem("cart");
+
+location.reload();
+
+}
+
+</script>
+
+</body>
+</html>
